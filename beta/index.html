@@ -7,7 +7,7 @@
 <title>Vận Hành Kho PLP</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@500;600&display=swap">
 <script src="config.js"></script><script>window.__APP_URL = location.href.split(/[?#]/)[0].replace(/\/beta\/(index\.html)?$/, "/");</script><!-- Lần sửa 105 — link /exec cho nút "Cài app về máy" -->
-<script defer src="libs.js?v=5a4774e6"></script>
+<script defer src="libs.js?v=f92d45f9"></script>
 <style>
   html, body { margin: 0; padding: 0; background: #F3F5F9; color-scheme: light; }
   /* Lần sửa 117 — NÂNG CẤP CẢM GIÁC: chữ mịn, số thẳng cột (mọi bảng tiền / số lượng), ô tích cùng màu chủ đạo */
@@ -53,6 +53,14 @@
   @media (any-pointer: coarse) and (min-width: 700px) {
     :root { --sales-max: 860px; --checker-max: 780px; }
   }
+  /* Lần sửa 159 — cột nút In / Xoá của bảng đơn: chuột giữ gọn như cũ; màn cảm ứng nút 40px và tách xa để không bấm nhầm Xoá */
+  .plp-acts { display: flex; justify-content: space-between; width: 74px; flex-shrink: 0; }
+  .plp-acts1 { width: 36px; }
+  @media (any-pointer: coarse) {
+    .plp-acts { width: 104px; }
+    .plp-acts1 { width: 40px; }
+    .plp-acts > button { min-width: 40px !important; min-height: 40px !important; }
+  }
   /* Lần sửa 92 — thanh điều hướng: rê chuột / focus bàn phím */
   .plp-nav-item:hover { background: rgba(196, 22, 28, 0.06) !important; }
   .plp-nav-item:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid #2557D6 !important; outline-offset: 2px; } /* Lần sửa 115 — !important: nút đặt all: unset / outline trong thẻ vẫn hiện viền khi dùng bàn phím */
@@ -63,7 +71,7 @@
   input[type="checkbox"]:focus:not(:focus-visible), input[type="radio"]:focus:not(:focus-visible) { outline: none !important; }
 </style>
 
-<script>window.__BUILD_V = "5a4774e6";(function () {var beta = /\/beta\//.test(location.pathname); window.__PLP_BETA = beta;if (beta) { document.title = "THỬ · " + document.title; return; }var h = document.head, add = function (tag, at) { var e = document.createElement(tag); for (var k in at) e.setAttribute(k, at[k]); h.appendChild(e); };add("link", { rel: "manifest", href: "manifest.webmanifest" }); add("link", { rel: "apple-touch-icon", href: "icons/icon-192.png" });add("meta", { name: "theme-color", content: "#D32027" }); add("meta", { name: "apple-mobile-web-app-capable", content: "yes" });if ("serviceWorker" in navigator) window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });})();</script>
+<script>window.__BUILD_V = "f92d45f9";(function () {var beta = /\/beta\//.test(location.pathname); window.__PLP_BETA = beta;if (beta) { document.title = "THỬ · " + document.title; return; }var h = document.head, add = function (tag, at) { var e = document.createElement(tag); for (var k in at) e.setAttribute(k, at[k]); h.appendChild(e); };add("link", { rel: "manifest", href: "manifest.webmanifest" }); add("link", { rel: "apple-touch-icon", href: "icons/icon-192.png" });add("meta", { name: "theme-color", content: "#D32027" }); add("meta", { name: "apple-mobile-web-app-capable", content: "yes" });if ("serviceWorker" in navigator) window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });})();</script>
 </head>
 <body>
 <div id="root">
@@ -124,6 +132,6 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
 
 
 
-<script defer src="app.js?v=5a4774e6"></script>
+<script defer src="app.js?v=f92d45f9"></script>
 </body>
 </html>
