@@ -7,11 +7,13 @@
 <title>Vận Hành Kho PLP</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@500;600&display=swap">
 <script src="config.js"></script><script>window.__APP_URL = location.href.split(/[?#]/)[0].replace(/\/beta\/(index\.html)?$/, "/");</script><!-- Lần sửa 105 — link /exec cho nút "Cài app về máy" -->
-<script defer src="libs.js?v=7f03e776"></script>
+<script defer src="libs.js?v=5a4774e6"></script>
 <style>
   html, body { margin: 0; padding: 0; background: #F3F5F9; color-scheme: light; }
   /* Lần sửa 117 — NÂNG CẤP CẢM GIÁC: chữ mịn, số thẳng cột (mọi bảng tiền / số lượng), ô tích cùng màu chủ đạo */
-  body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility;
+  /* Lần sửa 158 — kiểu chữ đặt ở <body>: các cửa sổ gắn thẳng vào <body> (Đơn cũ, Tạo đơn mới, quét mã, cài app...) nằm ngoài khung App
+     nên trước đây rơi về chữ có chân của trình duyệt. Phiếu in và tem tự đặt Arial, không bị ảnh hưởng. */
+  body { font-family: Inter, sans-serif; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility;
     font-variant-numeric: tabular-nums; accent-color: #1B2433; -webkit-tap-highlight-color: rgba(196, 22, 28, 0.10); }
   ::selection { background: rgba(37, 87, 214, 0.18); }
   /* Lần sửa 127 — ô "Chọn tệp" không được rộng hơn khung (điện thoại: tab Khách hàng tràn ngang 14px) */
@@ -61,7 +63,7 @@
   input[type="checkbox"]:focus:not(:focus-visible), input[type="radio"]:focus:not(:focus-visible) { outline: none !important; }
 </style>
 
-<script>window.__BUILD_V = "7f03e776";(function () {var beta = /\/beta\//.test(location.pathname); window.__PLP_BETA = beta;if (beta) { document.title = "THỬ · " + document.title; return; }var h = document.head, add = function (tag, at) { var e = document.createElement(tag); for (var k in at) e.setAttribute(k, at[k]); h.appendChild(e); };add("link", { rel: "manifest", href: "manifest.webmanifest" }); add("link", { rel: "apple-touch-icon", href: "icons/icon-192.png" });add("meta", { name: "theme-color", content: "#D32027" }); add("meta", { name: "apple-mobile-web-app-capable", content: "yes" });if ("serviceWorker" in navigator) window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });})();</script>
+<script>window.__BUILD_V = "5a4774e6";(function () {var beta = /\/beta\//.test(location.pathname); window.__PLP_BETA = beta;if (beta) { document.title = "THỬ · " + document.title; return; }var h = document.head, add = function (tag, at) { var e = document.createElement(tag); for (var k in at) e.setAttribute(k, at[k]); h.appendChild(e); };add("link", { rel: "manifest", href: "manifest.webmanifest" }); add("link", { rel: "apple-touch-icon", href: "icons/icon-192.png" });add("meta", { name: "theme-color", content: "#D32027" }); add("meta", { name: "apple-mobile-web-app-capable", content: "yes" });if ("serviceWorker" in navigator) window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });})();</script>
 </head>
 <body>
 <div id="root">
@@ -122,6 +124,6 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
 
 
 
-<script defer src="app.js?v=7f03e776"></script>
+<script defer src="app.js?v=5a4774e6"></script>
 </body>
 </html>
